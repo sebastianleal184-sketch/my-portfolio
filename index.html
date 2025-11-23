@@ -1,63 +1,73 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <link rel="stylesheet" href="styles.css">
-        <link rel="shortcut icon" href="images/icon.png">
-        <title>Home</title>
-    </head>
-    <body>
-        <header>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="images/icon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
             <div class="logo">
-                <img src="images/icon.png">
+                <img src="images/icon.png" alt="Logo">
             </div>
-            <!--heading tag h1,h2,h3...,h6-->
             <h1>My Portfolio</h1>
-            <!-- use anchor tag for links -->
-            <ul class="nav-bar"> <!--unordered list tag -->
-                <li><a class="current" href="index.html">About Me</a></li> <!-- list item tag -->
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="experience.html">Experience</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-
+            <nav>
+                <ul class="nav-bar">
+                    <li><a class="current" href="index.html">About Me</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
             <div class="socials">
-                <a href="https://github.com/divyabajaj0025" target="_blank"><img src="images/github-logo.png"></a>
-                <a href=""><img src="images/linkedin-logo.png"></a>
+                <a href="https://github.com/divyabajaj0025" target="_blank">
+                    <img src="images/github-logo.png" alt="GitHub">
+                </a>
+                <a href="">
+                    <img src="images/linkedin-logo.png" alt="LinkedIn">
+                </a>
             </div>
-        </header>
-
-        <div class="content">
-            <p>A CS Developer....</p>
-            <!--paragraph tag-->
-            <p style="color:aqua;">When was the last time you updated your design portfolio? (If you’re like me, it’s probably been a while.) 
-                <i>Maintaining a fresh portfolio is a good way to show off your skills to potential clients</i> and can be helpful when 
-                looking back on work for annual contest entries.</p>
-
-                <br/>
-                
-
-            <p class="abtMeText">If you’ve fallen behind with your <b>portfolio design</b>, or just need a new portfolio 
-                in general, this is a great opportunity to create something using trendy techniques and visuals.</p>
-
-                <br/>
-
-            <p class="abtMeText">A modern portfolio using design trends can make a great impression. 
-                A portfolio is also a representation of your skills — so design wisely! <br/> <!--break tag-->
-                Here’s a look at some of our favorite portfolio design trends.</p>
-
-            <br/>
-
-            <ol type="i" class="list-aboutme">
-                <li>Point 1</li>
-                <li>Another <b>important</b> point</li>
-            </ol>
-
-            <img class="home-image" src="images/icon.png" width="400" height="400" alt="Cannot load icon">
         </div>
+    </header>
 
-        <footer>
-            Copyright &copy; CSCI 1101
-        </footer>
+    <!-- Main Content -->
+    <main class="content">
+        <section class="about-me">
+            <div class="about-text">
+                <p>A CS Developer....</p>
+                <p class="highlight">
+                    When was the last time you updated your design portfolio? 
+                    <i>Maintaining a fresh portfolio is a good way to show off your skills to potential clients</i> 
+                    and can be helpful when looking back on work for annual contest entries.
+                </p>
+                <p>
+                    If you’ve fallen behind with your <b>portfolio design</b>, or just need a new portfolio 
+                    in general, this is a great opportunity to create something using trendy techniques and visuals.
+                </p>
+                <p>
+                    A modern portfolio using design trends can make a great impression. 
+                    A portfolio is also a representation of your skills — so design wisely! 
+                    Here’s a look at some of our favorite portfolio design trends.
+                </p>
+                <ol class="list-aboutme">
+                    <li>Point 1</li>
+                    <li>Another <b>important</b> point</li>
+                </ol>
+            </div>
+            <div class="about-image">
+                <img src="images/icon.png" alt="Portfolio Image">
+            </div>
+        </section>
+    </main>
 
-    </body>
+    <!-- Footer -->
+    <footer>
+        &copy; CSCI 1101
+    </footer>
+</body>
 </html>
